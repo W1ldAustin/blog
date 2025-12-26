@@ -1,0 +1,4 @@
+[submodule "w1ldblog/public"]
+	path = w1ldblog/public
+	url = https://github.com/W1ldAustin/wildaustin.github.io.git
+	branch = main

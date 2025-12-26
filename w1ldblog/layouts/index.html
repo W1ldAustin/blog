@@ -1,0 +1,17 @@
+{{ define "body" }}
+    <body class="{{ if .Site.Params.backgroundImage }} background-image" style="background-image: url('{{ .Site.Params.backgroundImage }}');" {{ else }}"{{ end }}>
+{{ end }}
+
+{{ define "main" }}
+    <div class="content-center">
+    <div>
+        <main>
+                <img style="border-radius: 50%;" src="https://raw.githubusercontent.com/W1ldAustin/images/refs/heads/main/pfp.jpg">
+                <h1>Austin</h1>
+                <b style="font-size: 25px;">Professional Tinkerer</b>
+                <br>
+                <br>
+                <center><a href="https://www.tiktok.com/@w1ldaustin" target="_blank"><img style="width: 64px; height: 64px;" src="https://raw.githubusercontent.com/W1ldAustin/images/refs/heads/main/tiktok.png"></a></center>
+        </main>
+    </div>
+{{ end }}
